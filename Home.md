@@ -17,8 +17,8 @@ Ho aggiunto _swiftloop_ per arrotondare i buchi.
 ![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20A%20SWIFT%20LOOP.JPG)
 
 Ho infine modellato la parte esterna per conferire la concavità e applicato _simmetry_.
-![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20A%20MOD.JP)
-![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20A%20MOD2.J)
+![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20A%20MOD.JPG)
+![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20A%20MOD2.JPG)
 ![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20A%20MOD3.JPG)
 
 
@@ -30,7 +30,7 @@ Ho modellato la parte finale rendendola più ampia affinché combaciasse con la 
 ![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20B%20MOD.JP)
 
 Risultato finale
-![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20B%20MOD%203.JP)
+![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20B%20MOD%203.JPG)
 
 
 ### PARTE C
