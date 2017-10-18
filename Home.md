@@ -47,8 +47,8 @@ Ho fatto un _torus_ seguendo le dimensioni della foto presa come riferimento e s
 ![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20C%2BD.JPG)
 
 Risultato finale
-![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/RAMINA.JPG)
 
+![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/RAMINA.JPG)
 
 
 
