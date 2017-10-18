@@ -46,7 +46,7 @@ Ho poi modellato i vertici per rendere il manico il più attinente alla realtà 
 Ho fatto un _torus_ seguendo le dimensioni della foto presa come riferimento e svolto _attach_ con la **parte C**.
 ![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20C%2BD.JPG)
 
-Risultato finale
+**## Risultato finale**
 
 ![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/RAMINA.JPG)
 
