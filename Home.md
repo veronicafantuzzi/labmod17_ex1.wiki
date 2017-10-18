@@ -10,8 +10,6 @@ Ho suddiviso la ramina in **4parti** denominate **A,B,C,D.**
 Sono partita da un box posto sulla parte terminale della ramina nella foto. Messo la trasparenza per lavorare meglio ho poi aggiunto dei _swiftloop_ e modellato i vertici seguendo il perimetro della foto sottostante.
 ![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20A.JPG)
 
-https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20A%20SWIFT%20LOOP.JPG
-
 Ho poi eliminato le facce nelle parti vuote della ramina e usato l'opzione _bridge_ tra i vari _edge_ in prossimità delle cavità.
 Ho aggiunto _swiftloop_ per arrotondare i buchi. 
 ![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20A%20SWIFT%20LOOP.JPG)
@@ -23,11 +21,11 @@ Ho infine modellato la parte esterna per conferire la concavità e applicato _si
 
 
 ### PARTE B
-![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20B.JP)
+![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20B.JPG)
 
 Ho modellato la parte finale rendendola più ampia affinché combaciasse con la **parte A** della ramina.
-![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20B%20SWIFT%20LOOP.JP)
-![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20B%20MOD.JP)
+![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20B%20SWIFT%20LOOP.JPG)
+![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20B%20MOD.JPG)
 
 Risultato finale
 ![](https://raw.githubusercontent.com/veronicafantuzzi/labmod17_ex1/master/img/tutorial/PARTE%20B%20MOD%203.JPG)
