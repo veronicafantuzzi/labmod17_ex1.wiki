@@ -1,32 +1,46 @@
-# Modellazione mestolo
-Apro 2 _viewports_ affiancate, FRONT E TOP  e in quest'ultima vista realizzo un rettangolo delle dimensioni della foto.
+HOT KEYS
+T vista top
+F vista front
+L vista left
+R scale
+Swift loop
+Chamfer
+Shell
+Extrude
+Turbosmooth
+
+# Preparazione dell’area di lavoro
+Ho inserito le due immagini di riferimento, una con vista dall’alto (centrata nell’origine degli assi) e un’altra vista di lato.
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/1.PNG)
+
+## Creazione del piano di partenza
+Tenendo come riferimento l’immagine del mestolo visto dall’alto e lavorando su una metà dell’oggetto, creo un piano nella parte circolare, con al su interno 4 segmenti verticali e 4 orizzontali.
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/2.PNG)
+Sposto manualmente i vertici fino a portarli sul perimetro della parte considerata. Ora applico Symmetry assicurandomi che il pivot sia come nella foto in allegato.
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/3.PNG)
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/4.PNG)
+
+## Creazione dei buchi
+Selezionare tutte i loop verticali come in foto e poi aggiungere il modificatore Chamfer con valore 0,5
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/5.PNG)
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/6.PNG)
+
+Ora vado a selezionare ed eliminare le facce che si sono ottenute, creando così i buchi del mestolo.
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/7.PNG)
+
+Il prossimo passo da fare è quello di creare un loop che sostenga il perimetro del nostro mestolo. Seleziono quindi tutti gli edge tranne quelli appena modificati, come si vede foto, e andando su Modeling scelgo Connect Edges.
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/8.PNG)
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/9.PNG)
+
+## Conferire tridimensionalità 
+Ora seleziono tutti i vertici tranne quelli perimetrali e sposto verso il basso lungo l’asse z. Ripeto la stessa operazione ma deselezionando i vertici perimetrali e anche quelli dell’anello più vicino ad esso portando ancora più in basso lungo l’asse z.
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/10.PNG)
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/11.PNG)
+
+## Conferire spessore
+Applico il modificatore Shell 
 
 
-Sono partita da un box posto sulla parte terminale della ramina nella foto. Messo la trasparenza per lavorare meglio ho poi aggiunto dei _swiftloop_ e modellato i vertici seguendo il perimetro della foto sottostante.
-
-
-Ho poi eliminato le facce nelle parti vuote della ramina e usato l'opzione _bridge_ tra i vari _edge_ in prossimità delle cavità.
-Ho aggiunto _swiftloop_ per arrotondare i buchi. 
-
-
-Ho infine modellato la parte esterna per conferire la concavità e applicato _simmetry_.
-
-
-
-
-
-
-### PARTE C
-Ho inserito _swiftloop_ in un parallelepipedo(box).
-
-
-Ho poi modellato i vertici per rendere il manico il più attinente alla realtà possibile.
-
-
-
-### PARTE D
-
-
-**## Risultato finale**
-
+## Modellazione del manico
+Inizio con l’estrudere il manico selezionando alcune facce della parte già modellata, vedi allegato, con il comando Extrude.
 
