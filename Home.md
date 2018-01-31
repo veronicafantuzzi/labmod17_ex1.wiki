@@ -1,6 +1,5 @@
 # MODELLAZIONE DI UN MESTOLO
-
-
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/MESTOLO.PNG)
 
 ### HOT KEYS
 T vista top
