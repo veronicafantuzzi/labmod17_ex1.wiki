@@ -35,12 +35,11 @@ Il prossimo passo da fare è quello di creare un loop che sostenga il perimetro 
 ## Conferire tridimensionalità 
 Ora seleziono tutti i vertici tranne quelli perimetrali e sposto verso il basso lungo l’asse z. Ripeto la stessa operazione ma deselezionando i vertici perimetrali e anche quelli dell’anello più vicino ad esso portando ancora più in basso lungo l’asse z.
 ![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/10.PNG)
-![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/11.PNG)
 
 ## Conferire spessore
 Applico il modificatore Shell 
-
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/11.PNG)
 
 ## Modellazione del manico
 Inizio con l’estrudere il manico selezionando alcune facce della parte già modellata, vedi allegato, con il comando Extrude.
-
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/12.PNG)
