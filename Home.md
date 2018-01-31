@@ -43,3 +43,17 @@ Applico il modificatore Shell
 ## Modellazione del manico
 Inizio con l’estrudere il manico selezionando alcune facce della parte già modellata, vedi allegato, con il comando Extrude.
 ![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/12.PNG)
+Aiutandomi con l'immagine frontale cerco la giusta inclinazione del manico.
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/13.PNG)
+Ora con il comando scale e aggiungendo swiftloop conferisco tridimensionalità.
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/15.PNG)
+
+## Modellazione parte finale
+Estrudendo le facce porto i vertici sulla circonferenza del cerchio.
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/16.PNG)
+Ora selezionando sia la faccia superiore che quella inferiore, aggiungo il modificatore Bevel.
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/19.PNG)
+Fino a creare un risultato simile
+![](https://github.com/veronicafantuzzi/labmod17_ex1/blob/master/img/tutorial/20.PNG)
+
+
