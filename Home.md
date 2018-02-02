@@ -3,13 +3,21 @@
 
 ### HOT KEYS
 T vista top
+
 F vista front
+
 L vista left
+
 R scale
+
 Swift loop
+
 Chamfer
+
 Shell
+
 Extrude
+
 Turbosmooth
 
 ## Preparazione dell’area di lavoro
